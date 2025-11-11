@@ -1,0 +1,424 @@
+.header2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 450PX;
+    padding-right: 340px;
+    background-color: #EBF1FF;
+    height: 70PX;
+
+}
+
+header {
+    margin-bottom: 0px;
+}
+
+.new-div {
+    position: fixed;
+    top: 0px;
+}
+
+body {
+    margin-top: 200px;
+}
+
+.head {
+    display: flex;
+    gap: 10px;
+
+}
+
+div a {
+    text-decoration: underline;
+    border: 0px #EBF1FF;
+    color: black;
+    text-align: center;
+}
+
+.login {
+    display: flex;
+    padding: 0px 0px;
+}
+
+.sell2 {
+    position: absolute;
+    left: 2320PX;
+    top: px;
+    font-size: 20px;
+}
+
+.sell {
+    position: absolute;
+    left: 2298px;
+    top: 23px;
+
+}
+
+.log {
+    position: absolute;
+    right: 600px;
+    font-size: 30px;
+    top: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.word {
+    font-size: 20px;
+}
+
+.two0 {
+    display: flex;
+    padding: 10px 240px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    height: 30px;
+    width: 60px;
+    margin-left: 230px;
+    padding-right: 30px;
+
+}
+
+.two {
+    position: absolute;
+    left: 435px;
+
+}
+
+.two1 {
+    position: absolute;
+    left: 465px;
+    top: 72px;
+}
+
+.two2 {
+    position: absolute;
+    left: 868px;
+}
+
+.search {
+    padding: 13px 92px;
+    font-size: 20px;
+    border-radius: 10px;
+
+}
+
+.search2 {
+    display: flex;
+    padding: 10PX 980px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    height: 30px;
+    width: 60px;
+    margin-right: 300px;
+}
+
+.div1 {
+    display: flex;
+    gap: 0px;
+    background-color: white;
+}
+
+.search1 {
+    position: absolute;
+    top: 72px;
+    right: 250px;
+    height: 50px;
+    width: 1640px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace
+}
+
+.submit {
+    position: absolute;
+    right: 250px;
+    height: 53px;
+    width: 180px;
+    border-radius: 10px;
+    border: none;
+    top: 73px;
+    background-color: #002F34;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.se {
+    position: absolute;
+    top: 73px;
+    right: 250px;
+}
+
+.margin {
+    margin-top: 50px;
+}
+
+.body1 {
+    margin-top: 100px;
+    display: flex;
+
+
+}
+
+div a {
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-left: 120px;
+    font-size: x-large;
+    word-spacing: 0px;
+}
+
+
+.size-6 {
+    align-items: center;
+    cursor: #002f34;
+    font-weight: 600;
+    text-transform: capitalize;
+    height: 20px;
+    width: 18px;
+
+}
+
+.img {
+    display: flex;
+    justify-content: center;
+    margin-left: 70PX;
+    margin-right: 30px;
+    margin-top: 60px;
+    width: 90%;
+
+}
+
+.img2 {
+    margin-left: 650px;
+    margin-top: 70px;
+
+}
+
+.phone {
+    margin-left: 80px;
+    height: 140px;
+}
+
+.motor {
+    margin-left: 30px;
+    height: 140px;
+}
+
+.house {
+    margin-left: 40px;
+}
+
+.key {
+    margin-left: 50px;
+    height: 120px;
+    margin-top: 70px;
+}
+
+.camera {
+    margin-left: 70px;
+    height: 120px;
+    margin-top: 70px;
+}
+
+.bikes {
+    margin-left: 50px;
+    height: 170px;
+}
+
+.truck {
+    margin-left: 60px;
+    height: 160px;
+}
+
+.cloth {
+    margin-left: 80px;
+}
+
+.book {
+    padding-left: 80px;
+}
+
+.lego {
+    padding-left: 80px;
+}
+
+.job {
+    margin-left: 40px;
+}
+
+.animal {
+    margin-left: 50px;
+}
+
+.icons {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    margin-top: 40px;
+}
+
+
+
+
+
+
+figure {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: x-large;
+    font-weight: bolder;
+
+}
+
+.h1 {
+    margin: 100px 140px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 60px;
+    font-weight: bolder;
+}
+
+.pic {
+    margin: 0px 30px;
+}
+
+.pic1 {
+    margin-left: 150px;
+    border: 0.4px solid rgb(192, 189, 189);
+    height: 870px;
+}
+
+.box1 {
+    display: flex;
+    gap: 20px;
+}
+
+.top {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 22px;
+}
+
+.pp2 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 22px;
+    font-size: 30px;
+}
+
+.pp3 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 22px;
+    font-size: 30px;
+}
+
+.last {
+    margin-top: 100px;
+    font-size: 30px;
+    margin-left: 150px;
+}
+
+.ll2 {
+    color: #3A77FF;
+}
+
+.last0 {
+    display: flex;
+    background-color: #F2F4F5;
+}
+
+.last1 {
+    margin-top: 100px;
+    margin-left: 230px;
+}
+
+.last2 {
+    margin-top: 150px;
+    margin-left: 230px;
+}
+
+.last3 {
+    margin-top: 150px;
+    margin-left: 20px;
+}
+
+.last4 {
+    margin-top: 150px;
+    margin-left: 20px;
+}
+
+.sec0 {
+    padding-bottom: 150px;
+    padding-top: 150px;
+}
+
+.sec1 {
+    font-size: 40px;
+    font-weight: 900;
+    padding-left: 160px;
+}
+
+li {
+    font-size: 30px;
+    font-weight: 500;
+    padding-left: 120px;
+    list-style: none;
+    padding-top: 10px;
+}
+
+footer {
+
+    background-color: #F2F4F5;
+}
+
+.sec4 {
+    font-size: 40px;
+    font-weight: 900;
+    padding-left: 420px;
+    padding-top: 150px;
+}
+
+.foot1 {
+    padding-left: 20px;
+    margin-top: 40px;
+}
+
+.foot0 {
+    padding-left: 320px;
+    margin-top: 40px;
+}
+
+.end {
+    background-color: #002F34;
+    height: 120px;
+}
+
+.end1 {
+    text-align: right;
+    padding-top: 40px;
+    color: white;
+    font-size: 40px;
+    padding-right: 70px;
+}
+
+.fi {
+    display: flex;
+}
+
+.back {
+    position: fixed;
+    right: 50px;
+    bottom: 170px;
+    height: 70px;
+    width: 230px;
+    border-radius: 40px;
+    background-color: white;
+    text-decoration: none;
+    font-size: 28px;
+}
+
+.zx {
+    height: 30px;
+    width: 40px;
+}
+
+.a11 {
+    text-decoration: none;
+    color: black;
+}
